@@ -1,5 +1,7 @@
 # Churn de telecomunicações — experimento em CPU
 
+[![testes](https://github.com/MarcusFernando/churn-telecom-sintetico/actions/workflows/testes.yml/badge.svg?branch=main)](https://github.com/MarcusFernando/churn-telecom-sintetico/actions/workflows/testes.yml)
+
 **Os dados são sintéticos, conforme declaração do depositante; não representam clientes reais.** O gerador não foi verificado independentemente.
 
 Classificação binária com divisão determinística por ID, baseline de prevalência e regressão logística. O pré-processamento é ajustado apenas no treino. O protocolo está em PROTOCOL.md.
